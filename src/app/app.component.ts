@@ -24,10 +24,11 @@ export class AppComponent {
     const count = Number(localStorage.getItem('visitCount')) + 1;
     localStorage.setItem('visitCount', String(count));
   }
+
+  colorCheck(colorString: string): boolean {
+    return Object.values(Colors).includes(colorString as Colors);
+  }
 }
 
-function colorCheck(colorString: string): boolean {
-  return Object.values(Colors).includes(colorString as Colors);
-}
 
 
