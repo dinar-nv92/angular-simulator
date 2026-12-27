@@ -1,1 +1,41 @@
-<h1 style="display: flex; justify-content: center; font-family: sans-serif;">NGX SIMULATOR</h1>
+<header class="page-header">
+  <div class="container head">
+    <div class="logo-group">
+      <img src="/images/logo.png" alt="logo" class="logo">
+      <div class="logo-name">
+        <span>{{ companyName }}</span>
+      </div>
+    </div>
+    <nav class="nav-wrapper">
+      <a>Главная</a>
+      <a>Про гида</a>
+      <a>Программа тура</a>
+      <a>Стоимость</a>
+      <a>Блог</a>
+      <a>Контакты</a>
+    </nav>
+    <button id="consultation-btn">Консультация</button>
+  </div>
+</header>
+<section class="banner">
+  <h1 class="banner-caption">Насладись прогулкой в горах с командой единомышленников</h1>
+  <form role="search" class="container program_search">
+    <div class="program_configuration">
+      <select id="choose_location" name="choose_location" class="config_data">
+        <option value="" disabled selected>Локация для тура</option>
+      </select>
+      <span class="config_signature">выберите из списка</span>
+    </div>
+    <div class="program_configuration">
+      <input type="date" class="config_data">
+      <span class="config_signature">укажите дату</span>
+    </div>
+    <div class="program_configuration">
+      <select id="choose_participants" name="choose_participants" class="config_data">
+        <option value="" disabled selected>Участники</option>
+      </select>
+      <span class="config_signature">выберите из списка</span>
+    </div>
+    <button id="find_program__btn">Найти программу</button>
+  </form>
+</section>

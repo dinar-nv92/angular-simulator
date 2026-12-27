@@ -1,0 +1,21 @@
+@use './_fonts';
+@use './_normalize';
+
+* {
+  font-family: 'Nunito-Sans';
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  display: block;
+  width: 1180px;
+}
+
+:root {
+  --primary-color: #18121E;
+  --inverse-color: #FDFDFD;
+  --secondary: #F2BE22;
+  --background-btn: #1A3E3E;
+  --logo-width: 138px;
+}
